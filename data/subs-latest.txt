@@ -28,6 +28,7 @@ account-cpq-qa.genetec.com
 account-cpq-uat.genetec.com
 account-cpq.genetec.com
 account-crmextendedapi.genetec.com
+account-cxsast.genetec.com
 account-dap.genetec.com
 account-dbsrestapi.genetec.com
 account-developer.genetec.com
@@ -228,6 +229,7 @@ accounts-cpq-qa.genetec.com
 accounts-cpq-uat.genetec.com
 accounts-cpq.genetec.com
 accounts-crmextendedapi.genetec.com
+accounts-cxsast.genetec.com
 accounts-dap.genetec.com
 accounts-dbsrestapi.genetec.com
 accounts-developer.genetec.com
@@ -1137,6 +1139,7 @@ admin-api-cpq-qa.genetec.com
 admin-api-cpq-uat.genetec.com
 admin-api-cpq.genetec.com
 admin-api-crmextendedapi.genetec.com
+admin-api-cxsast.genetec.com
 admin-api-dap.genetec.com
 admin-api-dbsrestapi.genetec.com
 admin-api-developer.genetec.com
@@ -1333,6 +1336,7 @@ admin-cpq-qa.genetec.com
 admin-cpq-uat.genetec.com
 admin-cpq.genetec.com
 admin-crmextendedapi.genetec.com
+admin-cxsast.genetec.com
 admin-dap.genetec.com
 admin-dbsrestapi.genetec.com
 admin-developer.genetec.com
@@ -1533,6 +1537,7 @@ administrator-cpq-qa.genetec.com
 administrator-cpq-uat.genetec.com
 administrator-cpq.genetec.com
 administrator-crmextendedapi.genetec.com
+administrator-cxsast.genetec.com
 administrator-dap.genetec.com
 administrator-dbsrestapi.genetec.com
 administrator-developer.genetec.com
@@ -1733,6 +1738,7 @@ affiliate-cpq-qa.genetec.com
 affiliate-cpq-uat.genetec.com
 affiliate-cpq.genetec.com
 affiliate-crmextendedapi.genetec.com
+affiliate-cxsast.genetec.com
 affiliate-dap.genetec.com
 affiliate-dbsrestapi.genetec.com
 affiliate-developer.genetec.com
@@ -2168,6 +2174,7 @@ akamai-cpq-qa.genetec.com
 akamai-cpq-uat.genetec.com
 akamai-cpq.genetec.com
 akamai-crmextendedapi.genetec.com
+akamai-cxsast.genetec.com
 akamai-dap.genetec.com
 akamai-dbsrestapi.genetec.com
 akamai-developer.genetec.com
@@ -2368,6 +2375,7 @@ alpha-cpq-qa.genetec.com
 alpha-cpq-uat.genetec.com
 alpha-cpq.genetec.com
 alpha-crmextendedapi.genetec.com
+alpha-cxsast.genetec.com
 alpha-dap.genetec.com
 alpha-dbsrestapi.genetec.com
 alpha-developer.genetec.com
@@ -2568,6 +2576,7 @@ apache-cpq-qa.genetec.com
 apache-cpq-uat.genetec.com
 apache-cpq.genetec.com
 apache-crmextendedapi.genetec.com
+apache-cxsast.genetec.com
 apache-dap.genetec.com
 apache-dbsrestapi.genetec.com
 apache-developer.genetec.com
@@ -2771,6 +2780,7 @@ api-admin-cpq-qa.genetec.com
 api-admin-cpq-uat.genetec.com
 api-admin-cpq.genetec.com
 api-admin-crmextendedapi.genetec.com
+api-admin-cxsast.genetec.com
 api-admin-dap.genetec.com
 api-admin-dbsrestapi.genetec.com
 api-admin-developer.genetec.com
@@ -2968,6 +2978,7 @@ api-cpq-qa.genetec.com
 api-cpq-uat.genetec.com
 api-cpq.genetec.com
 api-crmextendedapi.genetec.com
+api-cxsast.genetec.com
 api-dap.genetec.com
 api-dbsrestapi.genetec.com
 api-developer.genetec.com
@@ -3051,6 +3062,7 @@ api-internal-cpq-qa.genetec.com
 api-internal-cpq-uat.genetec.com
 api-internal-cpq.genetec.com
 api-internal-crmextendedapi.genetec.com
+api-internal-cxsast.genetec.com
 api-internal-dap.genetec.com
 api-internal-dbsrestapi.genetec.com
 api-internal-developer.genetec.com
@@ -3368,6 +3380,7 @@ app-cpq-qa.genetec.com
 app-cpq-uat.genetec.com
 app-cpq.genetec.com
 app-crmextendedapi.genetec.com
+app-cxsast.genetec.com
 app-dap.genetec.com
 app-dbsrestapi.genetec.com
 app-developer.genetec.com
@@ -3803,6 +3816,7 @@ apps-cpq-qa.genetec.com
 apps-cpq-uat.genetec.com
 apps-cpq.genetec.com
 apps-crmextendedapi.genetec.com
+apps-cxsast.genetec.com
 apps-dap.genetec.com
 apps-dbsrestapi.genetec.com
 apps-developer.genetec.com
@@ -4238,6 +4252,7 @@ archive-cpq-qa.genetec.com
 archive-cpq-uat.genetec.com
 archive-cpq.genetec.com
 archive-crmextendedapi.genetec.com
+archive-cxsast.genetec.com
 archive-dap.genetec.com
 archive-dbsrestapi.genetec.com
 archive-developer.genetec.com
@@ -4438,6 +4453,7 @@ artifactory-cpq-qa.genetec.com
 artifactory-cpq-uat.genetec.com
 artifactory-cpq.genetec.com
 artifactory-crmextendedapi.genetec.com
+artifactory-cxsast.genetec.com
 artifactory-dap.genetec.com
 artifactory-dbsrestapi.genetec.com
 artifactory-developer.genetec.com
@@ -4873,6 +4889,7 @@ assets-cpq-qa.genetec.com
 assets-cpq-uat.genetec.com
 assets-cpq.genetec.com
 assets-crmextendedapi.genetec.com
+assets-cxsast.genetec.com
 assets-dap.genetec.com
 assets-dbsrestapi.genetec.com
 assets-developer.genetec.com
@@ -5074,6 +5091,7 @@ audit-cpq-qa.genetec.com
 audit-cpq-uat.genetec.com
 audit-cpq.genetec.com
 audit-crmextendedapi.genetec.com
+audit-cxsast.genetec.com
 audit-dap.genetec.com
 audit-dbsrestapi.genetec.com
 audit-developer.genetec.com
@@ -5274,6 +5292,7 @@ auth-cpq-qa.genetec.com
 auth-cpq-uat.genetec.com
 auth-cpq.genetec.com
 auth-crmextendedapi.genetec.com
+auth-cxsast.genetec.com
 auth-dap.genetec.com
 auth-dbsrestapi.genetec.com
 auth-developer.genetec.com
@@ -5945,6 +5964,7 @@ aws-cpq-qa.genetec.com
 aws-cpq-uat.genetec.com
 aws-cpq.genetec.com
 aws-crmextendedapi.genetec.com
+aws-cxsast.genetec.com
 aws-dap.genetec.com
 aws-dbsrestapi.genetec.com
 aws-developer.genetec.com
@@ -6850,6 +6870,7 @@ azure-cpq-qa.genetec.com
 azure-cpq-uat.genetec.com
 azure-cpq.genetec.com
 azure-crmextendedapi.genetec.com
+azure-cxsast.genetec.com
 azure-dap.genetec.com
 azure-dbsrestapi.genetec.com
 azure-developer.genetec.com
@@ -7050,6 +7071,7 @@ b2b-cpq-qa.genetec.com
 b2b-cpq-uat.genetec.com
 b2b-cpq.genetec.com
 b2b-crmextendedapi.genetec.com
+b2b-cxsast.genetec.com
 b2b-dap.genetec.com
 b2b-dbsrestapi.genetec.com
 b2b-developer.genetec.com
@@ -7250,6 +7272,7 @@ b2c-cpq-qa.genetec.com
 b2c-cpq-uat.genetec.com
 b2c-cpq.genetec.com
 b2c-crmextendedapi.genetec.com
+b2c-cxsast.genetec.com
 b2c-dap.genetec.com
 b2c-dbsrestapi.genetec.com
 b2c-developer.genetec.com
@@ -7450,6 +7473,7 @@ backup-cpq-qa.genetec.com
 backup-cpq-uat.genetec.com
 backup-cpq.genetec.com
 backup-crmextendedapi.genetec.com
+backup-cxsast.genetec.com
 backup-dap.genetec.com
 backup-dbsrestapi.genetec.com
 backup-developer.genetec.com
@@ -7650,6 +7674,7 @@ bak-cpq-qa.genetec.com
 bak-cpq-uat.genetec.com
 bak-cpq.genetec.com
 bak-crmextendedapi.genetec.com
+bak-cxsast.genetec.com
 bak-dap.genetec.com
 bak-dbsrestapi.genetec.com
 bak-developer.genetec.com
@@ -7850,6 +7875,7 @@ bamboo-cpq-qa.genetec.com
 bamboo-cpq-uat.genetec.com
 bamboo-cpq.genetec.com
 bamboo-crmextendedapi.genetec.com
+bamboo-cxsast.genetec.com
 bamboo-dap.genetec.com
 bamboo-dbsrestapi.genetec.com
 bamboo-developer.genetec.com
@@ -8020,7 +8046,6 @@ bamboo-www-preprod.genetec.com
 bamboo-www-prod-2.genetec.com
 bamboo-www.genetec.com
 bamboo.genetec.com
-bapi.genetec.com
 beta-add-ons-elasticsearch.genetec.com
 beta-add-ons-server.genetec.com
 beta-add-ons.genetec.com
@@ -8051,6 +8076,7 @@ beta-cpq-qa.genetec.com
 beta-cpq-uat.genetec.com
 beta-cpq.genetec.com
 beta-crmextendedapi.genetec.com
+beta-cxsast.genetec.com
 beta-dap.genetec.com
 beta-dbsrestapi.genetec.com
 beta-developer.genetec.com
@@ -8251,6 +8277,7 @@ beta2-cpq-qa.genetec.com
 beta2-cpq-uat.genetec.com
 beta2-cpq.genetec.com
 beta2-crmextendedapi.genetec.com
+beta2-cxsast.genetec.com
 beta2-dap.genetec.com
 beta2-dbsrestapi.genetec.com
 beta2-developer.genetec.com
@@ -8686,6 +8713,7 @@ billing-cpq-qa.genetec.com
 billing-cpq-uat.genetec.com
 billing-cpq.genetec.com
 billing-crmextendedapi.genetec.com
+billing-cxsast.genetec.com
 billing-dap.genetec.com
 billing-dbsrestapi.genetec.com
 billing-developer.genetec.com
@@ -9826,6 +9854,7 @@ booking-cpq-qa.genetec.com
 booking-cpq-uat.genetec.com
 booking-cpq.genetec.com
 booking-crmextendedapi.genetec.com
+booking-cxsast.genetec.com
 booking-dap.genetec.com
 booking-dbsrestapi.genetec.com
 booking-developer.genetec.com
@@ -10001,36 +10030,6 @@ bounces-account.genetec.com
 bounces-accounts.genetec.com
 bounces-admin-api.genetec.com
 bounces-admin.genetec.com
-bounces-administrator.genetec.com
-bounces-affiliate.genetec.com
-bounces-akamai.genetec.com
-bounces-alpha.genetec.com
-bounces-apache.genetec.com
-bounces-api-admin.genetec.com
-bounces-api-internal.genetec.com
-bounces-api.genetec.com
-bounces-app.genetec.com
-bounces-apps.genetec.com
-bounces-archive.genetec.com
-bounces-artifactory.genetec.com
-bounces-assets.genetec.com
-bounces-audit.genetec.com
-bounces-auth.genetec.com
-bounces-aws.genetec.com
-bounces-azure.genetec.com
-bounces-b2b.genetec.com
-bounces-b2c.genetec.com
-bounces-backup.genetec.com
-bounces-bak.genetec.com
-bounces-bamboo.genetec.com
-bounces-beta.genetec.com
-bounces-beta2.genetec.com
-bounces-billing.genetec.com
-bounces-booking.genetec.com
-bounces-build.genetec.com
-bounces-cache.genetec.com
-bounces-cd.genetec.com
-bounces-cdn.genetec.com
 bounces.genetec.com
 brxm-preprod.genetec.com
 build.genetec.com
@@ -10040,7 +10039,6 @@ campaigncalc.genetec.com
 canadacentral.staging.login.genetec.com
 cd.genetec.com
 cdn.genetec.com
-chat.genetec.com
 checkout.genetec.com
 ci.genetec.com
 clearpath.genetec.com
@@ -10066,6 +10064,7 @@ crm.dev.genetec.com
 crm.genetec.com
 crmextendedapi.genetec.com
 cs.genetec.com
+cxsast.genetec.com
 dap.genetec.com
 dashboard.genetec.com
 data.genetec.com
@@ -10117,6 +10116,7 @@ experiences.genetec.com
 experiment.genetec.com
 expglobal.login.genetec.com
 expwestus.login.genetec.com
+facilities.genetec.com
 fastly.genetec.com
 fdnortheurope.login.genetec.com
 fdwestus.login.genetec.com
@@ -10201,6 +10201,7 @@ learn.genetec.com
 learningcrew.genetec.com
 legacy.genetec.com
 legal.genetec.com
+library.genetec.com
 licensing.genetec.com
 load.genetec.com
 loadbalancer.genetec.com
@@ -10247,7 +10248,6 @@ ns1.genetec.com
 ns2.genetec.com
 oauth.genetec.com
 old.genetec.com
-one.genetec.com
 order-maint.genetec.com
 order.genetec.com
 orders.genetec.com
@@ -10344,7 +10344,6 @@ sec.genetec.com
 security.genetec.com
 sendgrid.genetec.com
 servicecatalog.genetec.com
-services.genetec.com
 sftp.genetec.com
 share.genetec.com
 shop-api.genetec.com
