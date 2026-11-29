@@ -1,7 +1,7 @@
 {
- "run_at": "2026-11-28 20:19 UTC",
- "subdomains_tracked": 10443,
- "cname_hosts": 46,
+ "run_at": "2026-11-29 07:40 UTC",
+ "subdomains_tracked": 10449,
+ "cname_hosts": 47,
  "findings": [
   {
    "subdomain": "lyncdiscover.genetec.com",
