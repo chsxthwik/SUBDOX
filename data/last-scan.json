@@ -1,6 +1,15 @@
 {
- "run_at": "2026-11-30 08:42 UTC",
+ "run_at": "2026-12-01 02:28 UTC",
  "subdomains_tracked": 10435,
  "cname_hosts": 47,
- "findings": []
+ "findings": [
+  {
+   "subdomain": "lyncdiscover.genetec.com",
+   "service": "unknown (dangling CNAME)",
+   "severity": "info",
+   "cname": "webdir.online.lync.com",
+   "evidence": "CNAME webdir.online.lync.com -> NXDOMAIN, no fingerprint match; manual review",
+   "key": "lyncdiscover.genetec.com|dangling"
+  }
+ ]
 }
