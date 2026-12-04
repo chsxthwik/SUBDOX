@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-03 07:40 UTC",
- "subdomains_tracked": 10440,
+ "run_at": "2026-12-04 08:08 UTC",
+ "subdomains_tracked": 10438,
  "cname_hosts": 47,
  "findings": [
   {
@@ -10,14 +10,6 @@
    "cname": "webdir.online.lync.com",
    "evidence": "CNAME webdir.online.lync.com -> NXDOMAIN, no fingerprint match; manual review",
    "key": "lyncdiscover.genetec.com|dangling"
-  },
-  {
-   "subdomain": "sip.genetec.com",
-   "service": "unknown (dangling CNAME)",
-   "severity": "info",
-   "cname": "sipdir.online.lync.com",
-   "evidence": "CNAME sipdir.online.lync.com -> NXDOMAIN, no fingerprint match; manual review",
-   "key": "sip.genetec.com|dangling"
   }
  ]
 }
