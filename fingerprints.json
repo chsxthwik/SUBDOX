@@ -804,7 +804,7 @@
   "vulnerable": true
  },
  {
-  "cicd_pass": true,
+  "cicd_pass": false,
   "cname": [
    "surveysparrow.com"
   ],
@@ -958,7 +958,7 @@
   "vulnerable": true
  },
  {
-  "cicd_pass": true,
+  "cicd_pass": false,
   "cname": [
    "worksites.net",
    "69.164.223.206"
