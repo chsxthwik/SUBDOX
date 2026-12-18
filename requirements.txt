@@ -1,2 +1,2 @@
-dnspython>=2.4
-requests>=2.31
+dnspython>=2.9.2
+requests>=2.34.2

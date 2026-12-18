@@ -4,7 +4,7 @@
   <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/chsxthwik/SUBDOX"></a>
   <a href="https://github.com/chsxthwik/SUBDOX/actions/workflows/check.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/chsxthwik/SUBDOX/check.yml?label=check"></a>
   <a href="https://github.com/chsxthwik/SUBDOX/actions/workflows/scan.yml"><img alt="scan" src="https://img.shields.io/github/actions/workflow/status/chsxthwik/SUBDOX/scan.yml?label=scan"></a>
-  <img alt="python" src="https://img.shields.io/badge/python-3.12-blue">
+  <img alt="python" src="https://img.shields.io/badge/python-3.15-blue">
   <a href="https://github.com/chsxthwik/SUBDOX/commits/main"><img alt="last commit" src="https://img.shields.io/github/last-commit/chsxthwik/SUBDOX"></a>
 </p>
 
