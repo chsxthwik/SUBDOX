@@ -10064,7 +10064,6 @@ crm.dev.genetec.com
 crm.genetec.com
 crmextendedapi.genetec.com
 cxsast.genetec.com
-cycle.genetec.com
 dap.genetec.com
 dashboard.genetec.com
 data.genetec.com
@@ -10214,6 +10213,7 @@ marketing.genetec.com
 marketo.genetec.com
 measure.genetec.com
 media.genetec.com
+meeting.genetec.com
 meetings-a.genetec.com
 meetings-b.genetec.com
 meetings-test.genetec.com
@@ -10389,7 +10389,6 @@ testapp.login.genetec.com
 testing.genetec.com
 ticket.genetec.com
 tickets.genetec.com
-time.genetec.com
 tip.genetec.com
 tipstaging.genetec.com
 tipsts-maint.genetec.com
