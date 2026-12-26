@@ -63,6 +63,7 @@ account-gcs-resources-uat.genetec.com
 account-gcs-resources.genetec.com
 account-gelato-dev.genetec.com
 account-gelato.genetec.com
+account-genetec.genetec.com
 account-genetecedi.genetec.com
 account-ghostwriter.genetec.com
 account-gpnsdev.genetec.com
@@ -263,6 +264,7 @@ accounts-gcs-resources-uat.genetec.com
 accounts-gcs-resources.genetec.com
 accounts-gelato-dev.genetec.com
 accounts-gelato.genetec.com
+accounts-genetec.genetec.com
 accounts-genetecedi.genetec.com
 accounts-ghostwriter.genetec.com
 accounts-gpnsdev.genetec.com
@@ -1172,6 +1174,7 @@ admin-api-gcs-resources-uat.genetec.com
 admin-api-gcs-resources.genetec.com
 admin-api-gelato-dev.genetec.com
 admin-api-gelato.genetec.com
+admin-api-genetec.genetec.com
 admin-api-genetecedi.genetec.com
 admin-api-ghostwriter.genetec.com
 admin-api-gpnsdev.genetec.com
@@ -1368,6 +1371,7 @@ admin-gcs-resources-uat.genetec.com
 admin-gcs-resources.genetec.com
 admin-gelato-dev.genetec.com
 admin-gelato.genetec.com
+admin-genetec.genetec.com
 admin-genetecedi.genetec.com
 admin-ghostwriter.genetec.com
 admin-gpnsdev.genetec.com
@@ -1568,6 +1572,7 @@ administrator-gcs-resources-uat.genetec.com
 administrator-gcs-resources.genetec.com
 administrator-gelato-dev.genetec.com
 administrator-gelato.genetec.com
+administrator-genetec.genetec.com
 administrator-genetecedi.genetec.com
 administrator-ghostwriter.genetec.com
 administrator-gpnsdev.genetec.com
@@ -1768,6 +1773,7 @@ affiliate-gcs-resources-uat.genetec.com
 affiliate-gcs-resources.genetec.com
 affiliate-gelato-dev.genetec.com
 affiliate-gelato.genetec.com
+affiliate-genetec.genetec.com
 affiliate-genetecedi.genetec.com
 affiliate-ghostwriter.genetec.com
 affiliate-gpnsdev.genetec.com
@@ -2203,6 +2209,7 @@ akamai-gcs-resources-uat.genetec.com
 akamai-gcs-resources.genetec.com
 akamai-gelato-dev.genetec.com
 akamai-gelato.genetec.com
+akamai-genetec.genetec.com
 akamai-genetecedi.genetec.com
 akamai-ghostwriter.genetec.com
 akamai-gpnsdev.genetec.com
@@ -2403,6 +2410,7 @@ alpha-gcs-resources-uat.genetec.com
 alpha-gcs-resources.genetec.com
 alpha-gelato-dev.genetec.com
 alpha-gelato.genetec.com
+alpha-genetec.genetec.com
 alpha-genetecedi.genetec.com
 alpha-ghostwriter.genetec.com
 alpha-gpnsdev.genetec.com
@@ -2603,6 +2611,7 @@ apache-gcs-resources-uat.genetec.com
 apache-gcs-resources.genetec.com
 apache-gelato-dev.genetec.com
 apache-gelato.genetec.com
+apache-genetec.genetec.com
 apache-genetecedi.genetec.com
 apache-ghostwriter.genetec.com
 apache-gpnsdev.genetec.com
@@ -2806,6 +2815,7 @@ api-admin-gcs-resources-uat.genetec.com
 api-admin-gcs-resources.genetec.com
 api-admin-gelato-dev.genetec.com
 api-admin-gelato.genetec.com
+api-admin-genetec.genetec.com
 api-admin-genetecedi.genetec.com
 api-admin-ghostwriter.genetec.com
 api-admin-gpnsdev.genetec.com
@@ -3003,6 +3013,7 @@ api-gcs-resources-uat.genetec.com
 api-gcs-resources.genetec.com
 api-gelato-dev.genetec.com
 api-gelato.genetec.com
+api-genetec.genetec.com
 api-genetecedi.genetec.com
 api-ghostwriter.genetec.com
 api-gpnsdev.genetec.com
@@ -3086,6 +3097,7 @@ api-internal-gcs-resources-uat.genetec.com
 api-internal-gcs-resources.genetec.com
 api-internal-gelato-dev.genetec.com
 api-internal-gelato.genetec.com
+api-internal-genetec.genetec.com
 api-internal-genetecedi.genetec.com
 api-internal-ghostwriter.genetec.com
 api-internal-gpnsdev.genetec.com
@@ -3403,6 +3415,7 @@ app-gcs-resources-uat.genetec.com
 app-gcs-resources.genetec.com
 app-gelato-dev.genetec.com
 app-gelato.genetec.com
+app-genetec.genetec.com
 app-genetecedi.genetec.com
 app-ghostwriter.genetec.com
 app-gpnsdev.genetec.com
@@ -3838,6 +3851,7 @@ apps-gcs-resources-uat.genetec.com
 apps-gcs-resources.genetec.com
 apps-gelato-dev.genetec.com
 apps-gelato.genetec.com
+apps-genetec.genetec.com
 apps-genetecedi.genetec.com
 apps-ghostwriter.genetec.com
 apps-gpnsdev.genetec.com
@@ -4273,6 +4287,7 @@ archive-gcs-resources-uat.genetec.com
 archive-gcs-resources.genetec.com
 archive-gelato-dev.genetec.com
 archive-gelato.genetec.com
+archive-genetec.genetec.com
 archive-genetecedi.genetec.com
 archive-ghostwriter.genetec.com
 archive-gpnsdev.genetec.com
@@ -4473,6 +4488,7 @@ artifactory-gcs-resources-uat.genetec.com
 artifactory-gcs-resources.genetec.com
 artifactory-gelato-dev.genetec.com
 artifactory-gelato.genetec.com
+artifactory-genetec.genetec.com
 artifactory-genetecedi.genetec.com
 artifactory-ghostwriter.genetec.com
 artifactory-gpnsdev.genetec.com
@@ -4908,6 +4924,7 @@ assets-gcs-resources-uat.genetec.com
 assets-gcs-resources.genetec.com
 assets-gelato-dev.genetec.com
 assets-gelato.genetec.com
+assets-genetec.genetec.com
 assets-genetecedi.genetec.com
 assets-ghostwriter.genetec.com
 assets-gpnsdev.genetec.com
@@ -5109,6 +5126,7 @@ audit-gcs-resources-uat.genetec.com
 audit-gcs-resources.genetec.com
 audit-gelato-dev.genetec.com
 audit-gelato.genetec.com
+audit-genetec.genetec.com
 audit-genetecedi.genetec.com
 audit-ghostwriter.genetec.com
 audit-gpnsdev.genetec.com
@@ -5309,6 +5327,7 @@ auth-gcs-resources-uat.genetec.com
 auth-gcs-resources.genetec.com
 auth-gelato-dev.genetec.com
 auth-gelato.genetec.com
+auth-genetec.genetec.com
 auth-genetecedi.genetec.com
 auth-ghostwriter.genetec.com
 auth-gpnsdev.genetec.com
@@ -5980,6 +5999,7 @@ aws-gcs-resources-uat.genetec.com
 aws-gcs-resources.genetec.com
 aws-gelato-dev.genetec.com
 aws-gelato.genetec.com
+aws-genetec.genetec.com
 aws-genetecedi.genetec.com
 aws-ghostwriter.genetec.com
 aws-gpnsdev.genetec.com
@@ -6885,6 +6905,7 @@ azure-gcs-resources-uat.genetec.com
 azure-gcs-resources.genetec.com
 azure-gelato-dev.genetec.com
 azure-gelato.genetec.com
+azure-genetec.genetec.com
 azure-genetecedi.genetec.com
 azure-ghostwriter.genetec.com
 azure-gpnsdev.genetec.com
@@ -7085,6 +7106,7 @@ b2b-gcs-resources-uat.genetec.com
 b2b-gcs-resources.genetec.com
 b2b-gelato-dev.genetec.com
 b2b-gelato.genetec.com
+b2b-genetec.genetec.com
 b2b-genetecedi.genetec.com
 b2b-ghostwriter.genetec.com
 b2b-gpnsdev.genetec.com
@@ -7285,6 +7307,7 @@ b2c-gcs-resources-uat.genetec.com
 b2c-gcs-resources.genetec.com
 b2c-gelato-dev.genetec.com
 b2c-gelato.genetec.com
+b2c-genetec.genetec.com
 b2c-genetecedi.genetec.com
 b2c-ghostwriter.genetec.com
 b2c-gpnsdev.genetec.com
@@ -7485,6 +7508,7 @@ backup-gcs-resources-uat.genetec.com
 backup-gcs-resources.genetec.com
 backup-gelato-dev.genetec.com
 backup-gelato.genetec.com
+backup-genetec.genetec.com
 backup-genetecedi.genetec.com
 backup-ghostwriter.genetec.com
 backup-gpnsdev.genetec.com
@@ -7685,6 +7709,7 @@ bak-gcs-resources-uat.genetec.com
 bak-gcs-resources.genetec.com
 bak-gelato-dev.genetec.com
 bak-gelato.genetec.com
+bak-genetec.genetec.com
 bak-genetecedi.genetec.com
 bak-ghostwriter.genetec.com
 bak-gpnsdev.genetec.com
@@ -7885,6 +7910,7 @@ bamboo-gcs-resources-uat.genetec.com
 bamboo-gcs-resources.genetec.com
 bamboo-gelato-dev.genetec.com
 bamboo-gelato.genetec.com
+bamboo-genetec.genetec.com
 bamboo-genetecedi.genetec.com
 bamboo-ghostwriter.genetec.com
 bamboo-gpnsdev.genetec.com
@@ -8320,6 +8346,7 @@ beta-gcs-resources-uat.genetec.com
 beta-gcs-resources.genetec.com
 beta-gelato-dev.genetec.com
 beta-gelato.genetec.com
+beta-genetec.genetec.com
 beta-genetecedi.genetec.com
 beta-ghostwriter.genetec.com
 beta-gpnsdev.genetec.com
@@ -8520,6 +8547,7 @@ beta2-gcs-resources-uat.genetec.com
 beta2-gcs-resources.genetec.com
 beta2-gelato-dev.genetec.com
 beta2-gelato.genetec.com
+beta2-genetec.genetec.com
 beta2-genetecedi.genetec.com
 beta2-ghostwriter.genetec.com
 beta2-gpnsdev.genetec.com
@@ -8955,6 +8983,7 @@ billing-gcs-resources-uat.genetec.com
 billing-gcs-resources.genetec.com
 billing-gelato-dev.genetec.com
 billing-gelato.genetec.com
+billing-genetec.genetec.com
 billing-genetecedi.genetec.com
 billing-ghostwriter.genetec.com
 billing-gpnsdev.genetec.com
@@ -9999,44 +10028,18 @@ bloomreachsite-uat-sso.genetec.com
 bloomreachsite-uat-stage.genetec.com
 bloomreachsite-uat-staging.genetec.com
 bloomreachsite-uat-staging2.genetec.com
-bloomreachsite-uat-static.genetec.com
-bloomreachsite-uat-status.genetec.com
-bloomreachsite-uat-store.genetec.com
-bloomreachsite-uat-stress.genetec.com
-bloomreachsite-uat-stripe.genetec.com
-bloomreachsite-uat-support.genetec.com
-bloomreachsite-uat-survey.genetec.com
-bloomreachsite-uat-teamcity.genetec.com
-bloomreachsite-uat-terms.genetec.com
-bloomreachsite-uat-test.genetec.com
-bloomreachsite-uat-testing.genetec.com
-bloomreachsite-uat-ticket.genetec.com
-bloomreachsite-uat-tickets.genetec.com
-bloomreachsite-uat-tomcat.genetec.com
-bloomreachsite-uat-twilio.genetec.com
-bloomreachsite-uat-uat-api.genetec.com
-bloomreachsite-uat-uat.genetec.com
-bloomreachsite-uat-uat2.genetec.com
-bloomreachsite-uat-user.genetec.com
-bloomreachsite-uat-users.genetec.com
-bloomreachsite-uat-vendor.genetec.com
-bloomreachsite-uat-vendors.genetec.com
-bloomreachsite-uat-vercel.genetec.com
-bloomreachsite-uat-vpn.genetec.com
-bloomreachsite-uat-wap.genetec.com
-bloomreachsite-uat-web.genetec.com
-bloomreachsite-uat-webmail.genetec.com
-bloomreachsite-uat-wiki.genetec.com
-bloomreachsite-uat-www2.genetec.com
 bloomreachsite-uat.genetec.com
 booking.genetec.com
+boss.genetec.com
 brxm-preprod.genetec.com
 build.genetec.com
 cache.genetec.com
+calculator.genetec.com
 campaigncalc.genetec.com
 canadacentral.staging.login.genetec.com
 cd.genetec.com
 cdn.genetec.com
+chat.genetec.com
 checkout.genetec.com
 ci.genetec.com
 clearpath.genetec.com
@@ -10057,9 +10060,11 @@ cpq-dev.genetec.com
 cpq-qa.genetec.com
 cpq-uat.genetec.com
 cpq.genetec.com
+crl.genetec.com
 crm.dev.genetec.com
 crm.genetec.com
 crmextendedapi.genetec.com
+cs.genetec.com
 cxsast.genetec.com
 dap.genetec.com
 dashboard.genetec.com
@@ -10079,6 +10084,7 @@ dio-api-uat.genetec.com
 dio-api.genetec.com
 dio.nonprod.genetec.com
 dioautomation.genetec.com
+distribution.genetec.com
 dmt.genetec.com
 dns.genetec.com
 docker.genetec.com
@@ -10100,7 +10106,6 @@ eastus.staging.login.genetec.com
 edcp.genetec.com
 edge.genetec.com
 elastic.genetec.com
-email.genetec.com
 email.rnd.genetec.com
 enterpriseenrollment.genetec.com
 erp.genetec.com
@@ -10112,6 +10117,7 @@ experiences.genetec.com
 experiment.genetec.com
 expglobal.login.genetec.com
 expwestus.login.genetec.com
+facilities.genetec.com
 fastly.genetec.com
 fdnortheurope.login.genetec.com
 fdwestus.login.genetec.com
@@ -10134,6 +10140,7 @@ gcs-resources.genetec.com
 gdpr.genetec.com
 gelato-dev.genetec.com
 gelato.genetec.com
+genetec.com
 genetecedi.genetec.com
 genetecedi.test.genetec.com
 ghostwriter.genetec.com
@@ -10210,6 +10217,7 @@ marketing.genetec.com
 marketo.genetec.com
 measure.genetec.com
 media.genetec.com
+meeting.genetec.com
 meetings-a.genetec.com
 meetings-b.genetec.com
 meetings-test.genetec.com
@@ -10238,6 +10246,7 @@ ns1.genetec.com
 ns2.genetec.com
 oauth.genetec.com
 old.genetec.com
+one.genetec.com
 order-maint.genetec.com
 order.genetec.com
 orders.genetec.com
@@ -10280,6 +10289,7 @@ prod.genetec.com
 production.genetec.com
 profile.genetec.com
 promo-maint.genetec.com
+promo.genetec.com
 proxy.genetec.com
 python.genetec.com
 qa-www.genetec.com
@@ -10334,7 +10344,6 @@ sec.genetec.com
 security.genetec.com
 sendgrid.genetec.com
 servicecatalog.genetec.com
-services.genetec.com
 sftp.genetec.com
 share.genetec.com
 shop-api.genetec.com
@@ -10421,12 +10430,15 @@ westeurope.staging.login.genetec.com
 westus.login.genetec.com
 westus.staging.login.genetec.com
 wiki.genetec.com
+www-dev.genetec.com
 www-preprod.genetec.com
 www-prod-2.genetec.com
 www.as2edi.genetec.com
+www.dap.genetec.com
 www.dio.nonprod.genetec.com
 www.events.genetec.com
 www.genetec.com
 www.genetec.comwww.genetec.com
+www.learningcrew.genetec.com
 www2.genetec.com
 zendesk.genetec.com
