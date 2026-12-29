@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.svg" alt="SUBDOX: subdomain takeover monitor" width="100%"></p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/chsxthwik/SUBDOX"></a>
-  <a href="https://github.com/chsxthwik/SUBDOX/actions/workflows/check.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/chsxthwik/SUBDOX/check.yml?label=check"></a>
-  <a href="https://github.com/chsxthwik/SUBDOX/actions/workflows/scan.yml"><img alt="scan" src="https://img.shields.io/github/actions/workflow/status/chsxthwik/SUBDOX/scan.yml?label=scan"></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/qxntmx/SUBDOX"></a>
+  <a href="https://github.com/qxntmx/SUBDOX/actions/workflows/check.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/qxntmx/SUBDOX/check.yml?label=check"></a>
+  <a href="https://github.com/qxntmx/SUBDOX/actions/workflows/scan.yml"><img alt="scan" src="https://img.shields.io/github/actions/workflow/status/qxntmx/SUBDOX/scan.yml?label=scan"></a>
   <img alt="python" src="https://img.shields.io/badge/python-3.15-blue">
-  <a href="https://github.com/chsxthwik/SUBDOX/commits/main"><img alt="last commit" src="https://img.shields.io/github/last-commit/chsxthwik/SUBDOX"></a>
+  <a href="https://github.com/qxntmx/SUBDOX/commits/main"><img alt="last commit" src="https://img.shields.io/github/last-commit/qxntmx/SUBDOX"></a>
 </p>
 
 SUBDOX watches your domains for **subdomain takeovers**. It runs on GitHub Actions every six hours, enumerates subdomains, checks their CNAMEs against the [can-i-take-over-xyz](https://github.com/EdOverflow/can-i-take-over-xyz) fingerprints, verifies the evidence, and sends a Telegram message once per finding. It needs no server.
