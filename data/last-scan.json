@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-31 20:04 UTC",
- "subdomains_tracked": 10449,
+ "run_at": "2027-01-01 07:10 UTC",
+ "subdomains_tracked": 10438,
  "cname_hosts": 48,
  "findings": [
   {
